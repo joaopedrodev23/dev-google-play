@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.db.entities
+﻿package com.joaop.renda.mei.financeiro.data.db.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
@@ -10,3 +10,4 @@ data class CategoryEntity(
     val name: String,
     val isDefault: Boolean
 )
+

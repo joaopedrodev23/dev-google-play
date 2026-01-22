@@ -1,4 +1,4 @@
-pluginManagement {
+﻿pluginManagement {
     repositories {
         google()
         mavenCentral()
@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "controle-financeiro-mei"
 include(":app")
+

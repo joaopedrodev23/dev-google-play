@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.db.entities
+﻿package com.joaop.renda.mei.financeiro.data.db.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
@@ -15,3 +15,4 @@ data class TransactionEntity(
     val category: String?,
     val description: String?
 )
+

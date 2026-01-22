@@ -1,7 +1,8 @@
-.env
+﻿.env
 .idea/
 .vscode/
 build/
 dist/
 node_modules/
 *.log
+

@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.repository
+﻿package com.joaop.renda.mei.financeiro.data.repository
 
 import com.joaop.renda.mei.financeiro.data.dao.TransactionDao
 import com.joaop.renda.mei.financeiro.data.db.entities.TransactionEntity
@@ -32,3 +32,4 @@ class TransactionRepository(
         return String.format(Locale.US, "%04d-%02d", year, safeMonth)
     }
 }
+

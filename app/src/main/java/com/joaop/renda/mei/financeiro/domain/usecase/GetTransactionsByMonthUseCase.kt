@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.domain.usecase
+﻿package com.joaop.renda.mei.financeiro.domain.usecase
 
 import com.joaop.renda.mei.financeiro.data.db.entities.TransactionEntity
 import com.joaop.renda.mei.financeiro.data.repository.TransactionRepository
@@ -11,3 +11,4 @@ class GetTransactionsByMonthUseCase(
         return repository.observeByMonth(year, month)
     }
 }
+

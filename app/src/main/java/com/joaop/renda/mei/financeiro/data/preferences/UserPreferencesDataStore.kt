@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.preferences
+﻿package com.joaop.renda.mei.financeiro.data.preferences
 
 import android.content.Context
 import androidx.datastore.preferences.core.Preferences
@@ -50,3 +50,4 @@ class UserPreferencesDataStore(context: Context) {
         }
     }
 }
+

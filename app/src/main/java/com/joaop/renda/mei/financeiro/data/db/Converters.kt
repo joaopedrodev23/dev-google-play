@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.db
+﻿package com.joaop.renda.mei.financeiro.data.db
 
 import androidx.room.TypeConverter
 import com.joaop.renda.mei.financeiro.domain.TransactionType
@@ -17,3 +17,4 @@ class Converters {
     @TypeConverter
     fun toType(value: String?): TransactionType? = value?.let { TransactionType.valueOf(it) }
 }
+

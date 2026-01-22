@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.dao
+﻿package com.joaop.renda.mei.financeiro.data.dao
 
 import androidx.room.Dao
 import androidx.room.Delete
@@ -33,3 +33,4 @@ interface TransactionDao {
     @Query("SELECT COALESCE(SUM(amountCents), 0) FROM transactions WHERE type = :type AND substr(date, 1, 7) = :yearMonth")
     fun observeTotalByType(yearMonth: String, type: TransactionType): Flow<Long>
 }
+

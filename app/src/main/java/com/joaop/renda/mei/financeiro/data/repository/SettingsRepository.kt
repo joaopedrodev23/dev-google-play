@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.repository
+﻿package com.joaop.renda.mei.financeiro.data.repository
 
 import com.joaop.renda.mei.financeiro.data.preferences.UserPreferencesDataStore
 import kotlinx.coroutines.flow.Flow
@@ -17,3 +17,4 @@ class SettingsRepository(
         preferences.setProUnlocked(value)
     }
 }
+

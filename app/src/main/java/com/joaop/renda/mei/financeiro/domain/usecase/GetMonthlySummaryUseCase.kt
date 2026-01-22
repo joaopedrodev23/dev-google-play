@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.domain.usecase
+﻿package com.joaop.renda.mei.financeiro.domain.usecase
 
 import com.joaop.renda.mei.financeiro.data.repository.TransactionRepository
 import com.joaop.renda.mei.financeiro.domain.MonthlySummary
@@ -22,3 +22,4 @@ class GetMonthlySummaryUseCase(
         }
     }
 }
+

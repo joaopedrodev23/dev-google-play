@@ -1,15 +1,15 @@
-package com.joaop.renda.mei.financeiro.data.repository
+ï»¿package com.joaop.renda.mei.financeiro.data.repository
 
 import com.joaop.renda.mei.financeiro.data.db.entities.CategoryEntity
 
 object DefaultCategories {
     private val names = listOf(
-        "Alimentação",
+        "AlimentaÃ§Ã£o",
         "Transporte",
         "Casa",
-        "Saúde",
+        "SaÃºde",
         "Lazer",
-        "Educação",
+        "EducaÃ§Ã£o",
         "Trabalho",
         "Outros"
     )
@@ -20,3 +20,4 @@ object DefaultCategories {
         }
     }
 }
+

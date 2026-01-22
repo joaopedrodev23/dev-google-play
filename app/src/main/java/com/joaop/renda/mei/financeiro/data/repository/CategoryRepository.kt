@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.repository
+﻿package com.joaop.renda.mei.financeiro.data.repository
 
 import com.joaop.renda.mei.financeiro.data.dao.CategoryDao
 import com.joaop.renda.mei.financeiro.data.db.entities.CategoryEntity
@@ -19,3 +19,4 @@ class CategoryRepository(
 
     suspend fun delete(category: CategoryEntity) = dao.delete(category)
 }
+

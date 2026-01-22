@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.db
+﻿package com.joaop.renda.mei.financeiro.data.db
 
 import android.content.Context
 import androidx.room.Database
@@ -37,3 +37,4 @@ abstract class AppDatabase : RoomDatabase() {
         }
     }
 }
+

@@ -1,4 +1,4 @@
-package com.joaop.renda.mei.financeiro.data.dao
+﻿package com.joaop.renda.mei.financeiro.data.dao
 
 import androidx.room.Dao
 import androidx.room.Delete
@@ -25,3 +25,4 @@ interface CategoryDao {
     @Delete
     suspend fun delete(category: CategoryEntity)
 }
+
